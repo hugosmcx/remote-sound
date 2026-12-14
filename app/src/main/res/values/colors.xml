@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#5946C7</color>
+    <color name="on_primary">#FFFFFFFF</color>
+    <color name="primary_container">#EEE9FF</color>
+    <color name="surface">#F8F7FC</color>
+    <color name="surface_container">#FFFFFFFF</color>
+    <color name="on_surface">#1D1B24</color>
+    <color name="on_surface_variant">#666371</color>
+    <color name="outline">#E5E2EC</color>
+    <color name="error">#BA1A1A</color>
+</resources>

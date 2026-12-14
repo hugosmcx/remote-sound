@@ -1,0 +1,81 @@
+<resources>
+    <string name="app_name">Remote Sound</string>
+    <string name="logo_mark">RS</string>
+    <string name="header_caption">Sua biblioteca de música</string>
+    <string name="collection_title">Artistas</string>
+    <string name="artists_section">Artistas</string>
+    <string name="albums_section">Álbuns</string>
+    <string name="tracks_section">Faixas</string>
+    <string name="back">Voltar</string>
+    <string name="track_download_prompt">Baixar faixa para ouvir offline</string>
+    <string name="track_offline_prompt">Disponível offline</string>
+    <string name="track_downloading">Preparando download…</string>
+    <string name="track_downloading_percent">Baixando… %1$d%%</string>
+    <string name="track_downloading_bytes">Baixando… %1$s</string>
+    <string name="track_download_error">Não foi possível baixar a faixa: %1$s</string>
+    <string name="catalog_updating">Atualizando catálogo…</string>
+    <string name="settings_title">Configurações</string>
+    <string name="settings_subtitle">Catálogo e armazenamento</string>
+    <string name="settings_catalog_section">CATÁLOGO</string>
+    <string name="settings_storage_section">ARMAZENAMENTO</string>
+    <string name="catalog_url_label">Endereço da lista remota</string>
+    <string name="save_catalog_url">Salvar endereço</string>
+    <string name="refresh_catalog">Atualizar lista remota</string>
+    <string name="settings_url_saved">Endereço salvo neste dispositivo.</string>
+    <string name="clear_local_data">Apagar dados locais</string>
+    <string name="clear_local_data_description">Remove o catálogo salvo, as faixas baixadas e as imagens e músicas em cache. O endereço da lista será mantido.</string>
+    <string name="clear_local_data_title">Apagar dados locais?</string>
+    <string name="clear_local_data_confirmation">O catálogo, as faixas offline e os caches serão removidos. A URL configurada continuará salva.</string>
+    <string name="clearing_local_data">Apagando dados locais…</string>
+    <string name="local_data_cleared">Dados locais apagados. A URL foi mantida.</string>
+    <string name="settings_operation_error">Não foi possível concluir a operação: %1$s</string>
+    <string name="empty_artist_list">Nenhum artista para exibir. Configure ou atualize a lista nas configurações.</string>
+    <string name="empty_albums_title">Nenhum álbum encontrado</string>
+    <string name="empty_tracks_title">Nenhuma faixa encontrada</string>
+    <string name="catalog_not_configured">Não configurado</string>
+    <string name="catalog_url_saved">URL cadastrada</string>
+    <string name="catalog_loading">Carregando…</string>
+    <string name="catalog_localhost_status">Atualize o servidor</string>
+    <string name="catalog_localhost_notice">No Emulador Android, localhost aponta para o emulador. Atualize para o IP do servidor.</string>
+    <string name="update_catalog">Corrigir URL</string>
+    <string name="catalog_load_error">Não foi possível carregar o catálogo</string>
+    <string name="catalog_load_error_detail">Falha ao carregar o catálogo: %1$s</string>
+    <string name="album_art">Capa do álbum</string>
+    <string name="play">Reproduzir</string>
+    <string name="pause">Pausar</string>
+    <string name="next_track">Próxima faixa</string>
+    <string name="previous_track">Faixa anterior</string>
+    <string name="play_icon">▶</string>
+    <string name="pause_icon">Ⅱ</string>
+    <string name="next_track_icon">⏭</string>
+    <string name="previous_track_icon">⏮</string>
+    <string name="playback_error">Não foi possível reproduzir esta faixa.</string>
+    <string name="playback_controller_error">Não foi possível iniciar os controles de áudio.</string>
+    <string name="playback_preparing">Preparando reprodução…</string>
+    <string name="play_track_accessibility">Baixar e reproduzir %1$s, por %2$s</string>
+    <string name="unknown_track">Faixa desconhecida</string>
+    <string name="unknown_artist">Artista desconhecido</string>
+    <string name="catalog_url_hint">http://10.2.25.218/rs/lista.txt</string>
+    <string name="invalid_catalog_url">Informe uma URL válida começando com http:// ou https://.</string>
+    <string name="cancel">Cancelar</string>
+    <plurals name="catalog_artist_count">
+        <item quantity="one">%d artista</item>
+        <item quantity="other">%d artistas</item>
+    </plurals>
+    <plurals name="settings_refresh_success">
+        <item quantity="one">Catálogo atualizado com %d artista.</item>
+        <item quantity="other">Catálogo atualizado com %d artistas.</item>
+    </plurals>
+    <plurals name="catalog_offline">
+        <item quantity="one">Catálogo salvo · %d artista</item>
+        <item quantity="other">Catálogo salvo · %d artistas</item>
+    </plurals>
+    <plurals name="artist_album_count">
+        <item quantity="one">%d álbum</item>
+        <item quantity="other">%d álbuns</item>
+    </plurals>
+    <plurals name="album_track_count">
+        <item quantity="one">%d faixa</item>
+        <item quantity="other">%d faixas</item>
+    </plurals>
+</resources>
